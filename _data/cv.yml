@@ -73,6 +73,17 @@ cv:
           - Taught Calculus II.
 
     Publications:
+      - title: A block coordinate descent method for nonconvex multiobjective optimization under Hölder continuity
+        authors:
+          - L. S. C. Calderón
+          - J. F. M. Ascona
+          - V. S. Amaral
+          - "*D. R. Souza*"
+        journal: arXiv:2611.33441 [math.OC]
+        date: "2026"
+        doi: 10.48550/arXiv.2611.33441
+        url: https://doi.org/10.48550/arXiv.2611.33441
+
       - title: A Partially Derivative-Free Proximal Method for Composite Multiobjective Optimization in the Holder Setting
         authors:
           - V. S. Amaral
