@@ -206,3 +206,16 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+/* Bilingual support (EN / PT) */
+html:not([data-lang="pt"]) {
+  .lang-pt {
+    display: none !important;
+  }
+}
+
+html[data-lang="pt"] {
+  .lang-en {
+    display: none !important;
+  }
+}

@@ -25,7 +25,13 @@ pagination:
 
   <div class="header-bar">
     <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
+    <h2>
+      {% if site.blog_description_pt %}
+        <span class="lang-en">{{ site.blog_description }}</span><span class="lang-pt">{{ site.blog_description_pt }}</span>
+      {% else %}
+        {{ site.blog_description }}
+      {% endif %}
+    </h2>
   </div>
   {% endif %}
 
@@ -117,6 +123,9 @@ pagination:
       {% assign read_time = post.feed_content | strip_html | number_of_words | divided_by: 180 | plus: 1 %}
     {% endif %}
     {% assign year = post.date | date: "%Y" %}
+    {% assign pt_months_full = 'janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro' | split: ',' %}
+    {% assign post_month_idx = post.date | date: '%m' | plus: 0 | minus: 1 %}
+    {% assign post_pt_month = pt_months_full[post_month_idx] %}
     {% assign tags = post.tags | join: "" %}
     {% assign categories = post.categories | join: "" %}
 
@@ -129,7 +138,13 @@ pagination:
 {% endif %}
         <h3>
         {% if post.redirect == blank %}
-          <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <a class="post-title" href="{{ post.url | relative_url }}">
+            {% if post.title_pt %}
+              <span class="lang-en">{{ post.title }}</span><span class="lang-pt">{{ post.title_pt }}</span>
+            {% else %}
+              {{ post.title }}
+            {% endif %}
+          </a>
         {% elsif post.redirect contains '://' %}
           <a class="post-title" href="{{ post.redirect }}" target="_blank">{{ post.title }}</a>
           <svg width="2rem" height="2rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
@@ -139,10 +154,16 @@ pagination:
           <a class="post-title" href="{{ post.redirect | relative_url }}">{{ post.title }}</a>
         {% endif %}
       </h3>
-      <p>{{ post.description }}</p>
+      <p>
+        {% if post.description_pt %}
+          <span class="lang-en">{{ post.description }}</span><span class="lang-pt">{{ post.description_pt }}</span>
+        {% else %}
+          {{ post.description }}
+        {% endif %}
+      </p>
       <p class="post-meta">
-        {{ read_time }} min read &nbsp; &middot; &nbsp;
-        {{ post.date | date: '%B %d, %Y' }}
+        {{ read_time }} <span class="lang-en">min read</span><span class="lang-pt">min de leitura</span> &nbsp; &middot; &nbsp;
+        <span class="lang-en">{{ post.date | date: '%B %d, %Y' }}</span><span class="lang-pt">{{ post.date | date: '%d' }} de {{ post_pt_month }} de {{ post.date | date: '%Y' }}</span>
         {% if post.external_source %}
         &nbsp; &middot; &nbsp; {{ post.external_source }}
         {% endif %}

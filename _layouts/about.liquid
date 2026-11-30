@@ -11,7 +11,13 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    <p class="desc">
+      {% if page.subtitle_pt %}
+        <span class="lang-en">{{ page.subtitle }}</span><span class="lang-pt">{{ page.subtitle_pt }}</span>
+      {% else %}
+        {{ page.subtitle }}
+      {% endif %}
+    </p>
   </header>
 
   <article>
@@ -33,7 +39,14 @@ layout: default
           %}
         {% endif %}
         {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
+          <div class="more-info">
+            {% if page.profile.more_info_pt %}
+              <div class="lang-en">{{ page.profile.more_info }}</div>
+              <div class="lang-pt">{{ page.profile.more_info_pt }}</div>
+            {% else %}
+              {{ page.profile.more_info }}
+            {% endif %}
+          </div>
         {% endif %}
       </div>
     {% endif %}
@@ -43,7 +56,9 @@ layout: default
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">
+          <span class="lang-en">news</span><span class="lang-pt">notícias</span>
+        </a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -51,7 +66,9 @@ layout: default
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
       <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">
+          <span class="lang-en">latest posts</span><span class="lang-pt">últimas postagens</span>
+        </a>
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
@@ -59,7 +76,9 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">
+          <span class="lang-en">selected publications</span><span class="lang-pt">publicações selecionadas</span>
+        </a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
@@ -69,7 +88,13 @@ layout: default
       <div class="social">
         <div class="contact-icons">{% social_links %}</div>
 
-        <div class="contact-note">{{ site.contact_note }}</div>
+        <div class="contact-note">
+          {% if site.contact_note_pt %}
+            <span class="lang-en">{{ site.contact_note }}</span><span class="lang-pt">{{ site.contact_note_pt }}</span>
+          {% else %}
+            {{ site.contact_note }}
+          {% endif %}
+        </div>
       </div>
     {% endif %}
 

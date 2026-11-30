@@ -188,3 +188,46 @@
     color: var(--global-hover-color);
   }
 }
+
+#lang-toggle {
+  padding: 0;
+  border: 0;
+  background-color: inherit;
+  color: var(--global-text-color);
+
+  .nav-link {
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+  }
+
+  .lang-sep {
+    opacity: 0.45;
+    margin: 0 0.15rem;
+  }
+
+  &:hover {
+    color: var(--global-hover-color);
+  }
+}
+
+html:not([data-lang="pt"]) #lang-toggle {
+  .lang-code-en {
+    font-weight: 700;
+    color: var(--global-theme-color);
+  }
+
+  .lang-code-pt {
+    opacity: 0.65;
+  }
+}
+
+html[data-lang="pt"] #lang-toggle {
+  .lang-code-pt {
+    font-weight: 700;
+    color: var(--global-theme-color);
+  }
+
+  .lang-code-en {
+    opacity: 0.65;
+  }
+}

@@ -1,0 +1,204 @@
+cv:
+  name: Danilo R. Souza
+  headline: Pesquisador em Otimização Matemática e Problemas Inversos
+  email:
+    - souzadr@unicamp.br
+    - souzadr1994@gmail.com
+  location: Unicamp, Campinas, SP, Brasil
+
+  social_networks:
+    - network: GitHub
+      username: Souza-DR
+    - network: LinkedIn
+      username: danilo-r-souza
+    - network: ORCID
+      username: 0000-0002-5504-4152
+
+  sections:
+    Resumo Profissional:
+      - Matemático com graduação (Bacharelado), mestrado e doutorado em Matemática pela Universidade Federal de Goiás (UFG). Minha pesquisa concentra-se em otimização contínua, otimização multiobjetivo, métodos livres de derivadas, problemas inversos e otimização estocástica em larga escala para Inversão da Forma de Onda Completa (FWI). Desenvolvo softwares científicos principalmente em Julia, com interesse em métodos numéricos, geofísica computacional, computação de alto desempenho e pipelines de computação científica multilinguagem.
+
+    Experiência:
+      - company: Universidade Estadual de Campinas - UNICAMP, IMECC
+        position: Pesquisador de Pós-Doutorado
+        location: Campinas, SP, Brasil
+        start_date: "2025"
+        end_date: Atual
+        summary: "FUSP/RCGI/TotalEnergies - projeto nº 4157. Coordenador: Prof. Dr. Bruno S. Carmo. Supervisor: Prof. Dr. Paulo J. S. Silva."
+        highlights:
+          - "Projeto: AVENIR - Imagem quantitativa avançada de carbonatos do pré-sal (Caracterização de reservatórios sísmicos utilizando FWI)."
+          - "Pesquisa em algoritmos de otimização estocástica em larga escala para Inversão da Forma de Onda Completa Elástica (EFWI), incluindo gradientes estocásticos, estratégias de aceleração e seleção otimizada de minibatches."
+
+      - company: Universidade de São Paulo - USP, IME - Departamento de Ciência da Computação
+        position: Pesquisador de Pós-Doutorado em Matemática Aplicada
+        location: São Paulo, SP, Brasil
+        start_date: "2023"
+        end_date: "2024"
+        summary: "Processo FAPESP nº 2022/16733-6. Coordenador/Supervisor: Prof. Dr. Ernesto G. Birgin. Pesquisador colaborador: Prof. Dr. Antoine Laurain."
+        highlights:
+          - "Projeto: Reconstrução de diagramas de Voronoi em tomografia por impedância elétrica."
+
+      - company: Instituto Federal de Goiás - Campus Cidade de Goiás
+        position: Professor Substituto
+        location: Goiás, GO, Brasil
+        start_date: "2020"
+        end_date: "2022"
+        highlights:
+          - Ministrou a disciplina de Cálculo II.
+
+    Formação Acadêmica:
+      - institution: Universidade Federal de Goiás - UFG
+        location: Goiânia, GO, Brasil
+        area: Matemática
+        degree: Doutorado
+        start_date: "2019"
+        end_date: "2023"
+        highlights:
+          - "Tese: Métodos Quase-Newton com Busca Linear de Wolfe para Otimização Multiobjetivo."
+
+      - institution: Universidade Federal de Goiás - UFG
+        location: Goiânia, GO, Brasil
+        area: Matemática
+        degree: Mestrado
+        start_date: "2017"
+        end_date: "2019"
+        highlights:
+          - "Dissertação: Método do gradiente conjugado Dai-Yuan modificado para otimização irrestrita."
+
+      - institution: Universidade Federal de Goiás - UFG
+        location: Goiânia, GO, Brasil
+        area: Matemática
+        degree: Bacharelado
+        start_date: "2012"
+        end_date: "2016"
+
+    Publicações:
+      - title: A block coordinate descent method for nonconvex multiobjective optimization under Hölder continuity
+        authors:
+          - L. S. C. Calderón
+          - J. F. M. Ascona
+          - V. S. Amaral
+          - "*D. R. Souza*"
+        journal: arXiv:2611.33441 [math.OC]
+        date: "2026"
+        doi: 10.48550/arXiv.2611.33441
+        url: https://doi.org/10.48550/arXiv.2611.33441
+
+      - title: A Partially Derivative-Free Proximal Method for Composite Multiobjective Optimization in the Holder Setting
+        authors:
+          - V. S. Amaral
+          - P. B. Assuncao
+          - "*D. R. Souza*"
+        journal: arXiv:2508.20071 [math.OC]
+        date: "2026"
+        doi: 10.48550/arXiv.2508.20071
+        url: https://doi.org/10.48550/arXiv.2508.20071
+
+      - title: "Reconstruction of Voronoi diagrams: the case of inverse conductivity problems"
+        authors:
+          - E. G. Birgin
+          - A. Laurain
+          - "*D. R. Souza*"
+        journal: Inverse Problems 41, 055007
+        date: "2025"
+        doi: 10.1088/1361-6420/adcb68
+        url: https://doi.org/10.1088/1361-6420/adcb68
+
+      - title: Reconstruction of Voronoi diagrams in inverse potential problems
+        authors:
+          - E. G. Birgin
+          - A. Laurain
+          - "*D. R. Souza*"
+        journal: "ESAIM: Control, Optimisation and Calculus of Variations 30, 85"
+        date: "2024"
+        doi: 10.1051/cocv/2024072
+        url: https://doi.org/10.1051/cocv/2024072
+
+      - title: Global convergence of a BFGS-type algorithm for nonconvex multiobjective optimization problems
+        authors:
+          - L. F. Prudente
+          - "*D. R. Souza*"
+        journal: Computational Optimization and Applications 88, 719-757
+        date: "2024"
+        doi: 10.1007/s10589-024-00571-x
+        url: https://doi.org/10.1007/s10589-024-00571-x
+
+      - title: Métodos Quase-Newton com Busca Linear de Wolfe para Otimização Multiobjetivo
+        authors:
+          - "*D. R. Souza*"
+        journal: Tese de Doutorado em Matemática, Universidade Federal de Goiás (UFG)
+        date: "2023"
+        url: https://repositorio.bc.ufg.br/tedeserver/api/core/bitstreams/64bb2388-607a-4877-ac69-38b989f74579/content
+
+      - title: A quasi-Newton method with Wolfe line searches for multiobjective optimization
+        authors:
+          - L. F. Prudente
+          - "*D. R. Souza*"
+        journal: Journal of Optimization Theory and Applications 194, 1107-1140
+        date: "2022"
+        doi: 10.1007/s10957-022-02072-5
+        url: https://doi.org/10.1007/s10957-022-02072-5
+
+      - title: Método do gradiente conjugado Dai-Yuan modificado para otimização irrestrita
+        authors:
+          - "*D. R. Souza*"
+        journal: Dissertação de Mestrado em Matemática, Universidade Federal de Goiás (UFG)
+        date: "2019"
+        url: https://repositorio.bc.ufg.br/tedeserver/api/core/bitstreams/ed33baf8-2725-4d5f-a174-167794f4f7ad/content
+
+    Habilidades:
+      - label: Matemática Aplicada e Otimização
+        details: Otimização Contínua, Otimização Multiobjetivo, Métodos Quase-Newton, Métodos de Gradiente Conjugado, Métodos Livres de Derivadas
+
+      - label: Problemas Inversos e Aplicações Computacionais
+        details: Problemas Inversos, Inversão da Forma de Onda Completa (FWI), FWI Elástica (EFWI), Tomografia por Impedância Elétrica
+
+      - label: Programação Científica
+        details: Julia, Python, MATLAB, Fortran, FEniCS
+
+    Idiomas:
+      - name: Português
+        summary: "Nativo"
+
+      - name: Inglês
+        summary: "Leitura e escrita intermediárias; conversação básica"
+
+    Interesses:
+      - label: Otimização Multiobjetivo
+        details: Métodos diretos vetoriais, Otimalidade de Pareto, Métodos quase-Newton, Métodos livres de derivadas
+
+      - label: Software Científico em Julia
+        details: Pacotes Julia, Solvers de otimização multiobjetivo, Problemas de benchmark, Métricas e perfis de desempenho
+
+      - label: Otimização em Larga Escala
+        details: Otimização escalar, Otimização estocástica, Estratégias de minibatch, Computação de alto desempenho
+
+      - label: Problemas Inversos e Matemática Aplicada
+        details: Inversão da Forma de Onda Completa (FWI), FWI Elástica (EFWI), Tomografia por Impedância Elétrica, Problemas inversos
+
+    Projetos:
+      - name: VectorOptimizationGroup
+        summary: Organização no GitHub voltada ao desenvolvimento de software para otimização multiobjetivo/vetorial, com pacotes Julia para solvers, problemas de benchmark, buscas lineares e avaliação experimental.
+        url: https://github.com/VectorOptimizationGroup
+        highlights:
+          - "Cofundador da organização junto com L. F. Prudente e Pedro Assuncao Filho."
+          - "MOSolvers.jl: Pacote Julia com solvers para otimização multiobjetivo."
+          - "MultiObjectiveProblems.jl: Biblioteca curada de problemas de benchmark multiobjetivo, registrada no repositório General da linguagem Julia."
+          - "MultiObjectiveLineSearches.jl: Pacote Julia independente para buscas lineares multiobjetivo, refatorado a partir do MOSolvers.jl com documentação dedicada."
+          - "MultiObjectiveMetrics.jl: Pacote Julia independente para indicadores de desempenho multiobjetivo (Purity, Γ-spread, Δ-spread, Covering e hipervolume exato), com documentação dedicada."
+
+    Referências:
+      - name: Leandro F. Prudente
+        icon: fa-solid fa-user
+        summary: Professor Associado no Instituto de Matemática e Estatística da Universidade Federal de Goiás (UFG). Seus interesses de pesquisa incluem programação não linear, otimização multiobjetivo, otimização numérica e álgebra linear numérica aplicada à otimização.
+        reference: Professor Associado no Instituto de Matemática e Estatística da Universidade Federal de Goiás (UFG). Seus interesses de pesquisa incluem programação não linear, otimização multiobjetivo, otimização numérica e álgebra linear numérica aplicada à otimização.
+
+      - name: Ernesto G. Birgin
+        icon: fa-solid fa-user
+        summary: Professor Titular no Departamento de Ciência da Computação do Instituto de Matemática e Estatística da Universidade de São Paulo (IME-USP). Membro do grupo de Otimização Contínua do IME-USP. Seus interesses de pesquisa incluem programação não linear, otimização e pesquisa operacional.
+        reference: Professor Titular no Departamento de Ciência da Computação do Instituto de Matemática e Estatística da Universidade de São Paulo (IME-USP). Membro do grupo de Otimização Contínua do IME-USP. Seus interesses de pesquisa incluem programação não linear, otimização e pesquisa operacional.
+
+      - name: Paulo J. S. Silva
+        icon: fa-solid fa-user
+        summary: Professor Titular no Departamento de Matemática Aplicada do Instituto de Matemática, Estatística e Computação Científica da Universidade Estadual de Campinas (IMECC-UNICAMP). Sua principal área de pesquisa é otimização contínua, particularmente programação convexa, com interesses adicionais em reconhecimento de padrões e máquinas de vetores de suporte.
+        reference: Professor Titular no Departamento de Matemática Aplicada do Instituto de Matemática, Estatística e Computação Científica da Universidade Estadual de Campinas (IMECC-UNICAMP). Sua principal área de pesquisa é otimização contínua, particularmente programação convexa, com interesses adicionais em reconhecimento de padrões e máquinas de vetores de suporte.

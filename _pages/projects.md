@@ -1,6 +1,7 @@
 ---
 layout: page
 title: projects
+title_pt: projetos
 permalink: /projects/
 nav: true
 nav_order: 3

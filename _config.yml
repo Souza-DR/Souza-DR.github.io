@@ -8,6 +8,8 @@ middle_name: R.
 last_name: Souza
 contact_note: >
   Mathematician and researcher in optimization and inverse problems.
+contact_note_pt: >
+  Matemático e pesquisador em otimização e problemas inversos.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Researcher in mathematical optimization and inverse problems, with applications in geophysics and FWI.
 footer_text: >
@@ -92,6 +94,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 
 blog_name: D. R. Souza # blog_name will be displayed in your blog page
 blog_description: notes on optimization, inverse problems, and scientific computing
+blog_description_pt: notas sobre otimização, problemas inversos e computação científica
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -333,6 +336,12 @@ filtered_bibtex_keywords:
     selected,
     slides,
     supp,
+    title_en,
+    title_pt,
+    abstract_pt,
+    note_pt,
+    location_pt,
+    month_pt,
     video,
     website,
   ]

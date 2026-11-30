@@ -15,10 +15,22 @@ layout: default
 
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
+    <h1 class="post-title">
+      {% if page.title_pt %}
+        <span class="lang-en">{{ page.title }}</span><span class="lang-pt">{{ page.title_pt }}</span>
+      {% else %}
+        {{ page.title }}
+      {% endif %}
+    </h1>
+    {% assign pt_months_full = 'janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro' | split: ',' %}
+    {% assign page_month_idx = page.date | date: '%m' | plus: 0 | minus: 1 %}
+    {% assign page_pt_month = pt_months_full[page_month_idx] %}
     <p class="post-meta">
-      Created on {{ page.date | date: '%B %d, %Y' }}
-      {% if page.author %}by {{ page.author }}{% endif %}
+      <span class="lang-en">Created on {{ page.date | date: '%B %d, %Y' }}</span>
+      <span class="lang-pt">Publicado em {{ page.date | date: '%d' }} de {{ page_pt_month }} de {{ page.date | date: '%Y' }}</span>
+      {% if page.author %}
+        <span class="lang-en">by {{ page.author }}</span><span class="lang-pt">por {{ page.author }}</span>
+      {% endif %}
       {% assign last_date = page.last_modified_at | default: page.last_updated %}
       {% if last_date %}, last updated on {{ last_date | date: '%B %d, %Y' }}{% endif %}
       {% if page.meta %}• {{ page.meta }}{% endif %}

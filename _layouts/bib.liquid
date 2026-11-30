@@ -48,7 +48,17 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    <div class="title">
+      {% if entry.title_en and entry.title_pt %}
+        <span class="lang-en">{{ entry.title_en }}</span><span class="lang-pt">{{ entry.title_pt }}</span>
+      {% elsif entry.title_en %}
+        <span class="lang-en">{{ entry.title_en }}</span><span class="lang-pt">{{ entry.title }}</span>
+      {% elsif entry.title_pt %}
+        <span class="lang-en">{{ entry.title }}</span><span class="lang-pt">{{ entry.title_pt }}</span>
+      {% else %}
+        {{ entry.title }}
+      {% endif %}
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
@@ -160,31 +170,54 @@
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
-    {% assign entrymonth = '' %}
+    {% assign entrymonth_en = '' %}
+    {% assign entrymonth_pt = '' %}
     {% if entry.month %}
-      {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
+      {% capture entrymonth_en %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
+      {% if entry.month_pt %}
+        {% capture entrymonth_pt %}{{ " " }}{{ entry.month_pt | capitalize }}{% endcapture %}
+      {% else %}
+        {% assign entrymonth_pt = entrymonth_en %}
+      {% endif %}
     {% endif %}
     {% assign entryyear = '' %}
     {% if entry.year %}
       {% capture entryyear %}{{ " " }}{{ entry.year }}{% endcapture %}
     {% endif %}
+    {% assign entrytype_en = entrytype %}
+    {% assign entrytype_pt = entrytype %}
     {% if entry.location %}
-      {% capture entrytype %}{{ entrytype }}{{ ", " }}{{ entry.location }}{% endcapture %}
+      {% capture entrytype_en %}{{ entrytype_en }}{{ ", " }}{{ entry.location }}{% endcapture %}
+      {% if entry.location_pt %}
+        {% capture entrytype_pt %}{{ entrytype_pt }}{{ ", " }}{{ entry.location_pt }}{% endcapture %}
+      {% else %}
+        {% capture entrytype_pt %}{{ entrytype_pt }}{{ ", " }}{{ entry.location }}{% endcapture %}
+      {% endif %}
     {% endif -%}
     {% if entry.additional_info %}
-      {% capture entrytype %}{{ entrytype }}{{ entry.additional_info | markdownify | remove: '<p>' | remove: '</p>' }}{% endcapture %}
+      {% capture entrytype_en %}{{ entrytype_en }}{{ entry.additional_info | markdownify | remove: '<p>' | remove: '</p>' }}{% endcapture %}
+      {% capture entrytype_pt %}{{ entrytype_pt }}{{ entry.additional_info | markdownify | remove: '<p>' | remove: '</p>' }}{% endcapture %}
     {% endif %}
     {% capture hook_exists %}{% file_exists _includes/hook/bib.liquid %}{% endcapture %}
     {% if hook_exists == 'true' %}
       {% include hook/bib.liquid %}
     {% endif %}
-    {% assign entrytype_text = entrytype | strip_html | strip %}
-    {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {% assign entrytype_text = entrytype_en | strip_html | strip %}
+    {% capture periodical_en %}{{ entrytype_en }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth_en }}{{ entryyear }}{% endcapture %}
+    {% capture periodical_pt %}{{ entrytype_pt }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth_pt }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}
+      {% if entry.location_pt or entry.month_pt %}
+        <span class="lang-en">{{ periodical_en | strip }}</span><span class="lang-pt">{{ periodical_pt | strip }}</span>
+      {% else %}
+        {{ periodical_en | strip }}
+      {% endif %}
     </div>
     <div class="periodical">
-      {{ entry.note | strip }}
+      {% if entry.note_pt %}
+        <span class="lang-en">{{ entry.note | strip }}</span><span class="lang-pt">{{ entry.note_pt | strip }}</span>
+      {% else %}
+        {{ entry.note | strip }}
+      {% endif %}
     </div>
 
     <!-- Links/Buttons -->
@@ -372,7 +405,12 @@
     {% if entry.abstract %}
       <!-- Hidden abstract block -->
       <div class="abstract hidden">
-        <p>{{ entry.abstract }}</p>
+        {% if entry.abstract_pt %}
+          <p class="lang-en">{{ entry.abstract }}</p>
+          <p class="lang-pt">{{ entry.abstract_pt }}</p>
+        {% else %}
+          <p>{{ entry.abstract }}</p>
+        {% endif %}
       </div>
     {% endif %}
 

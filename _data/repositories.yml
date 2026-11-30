@@ -5,7 +5,13 @@ repository_groups:
       [VectorOptimizationGroup](https://github.com/VectorOptimizationGroup), a
       GitHub organization focused on software for multiobjective/vector
       optimization.
+    description_pt: >
+      Sou cofundador do
+      [VectorOptimizationGroup](https://github.com/VectorOptimizationGroup), uma
+      organização no GitHub voltada ao desenvolvimento de software para
+      otimização multiobjetivo/vetorial.
     people_label: Co-founders
+    people_label_pt: Cofundadores
     people:
       - name: L. F. Prudente
         url: https://github.com/lfprudente
@@ -15,46 +21,63 @@ repository_groups:
       - name: MOSolvers.jl
         url: https://github.com/VectorOptimizationGroup/MOSolvers.jl
         summary: Solvers for multiobjective optimization.
+        summary_pt: Solvers para otimização multiobjetivo.
       - name: MultiObjectiveProblems.jl
         url: https://github.com/VectorOptimizationGroup/MultiObjectiveProblems.jl
         summary: Curated multiobjective benchmark problems with a consistent evaluation API, analytical derivatives for supported problems, and catalog queries.
+        summary_pt: Problemas de benchmark multiobjetivo curados com uma API de avaliação consistente, derivadas analíticas para problemas suportados e consultas ao catálogo.
         docs_url: https://vectoroptimizationgroup.github.io/MultiObjectiveProblems.jl/stable/
         status: Registered in Julia's General registry. Install with Pkg.add("MultiObjectiveProblems").
+        status_pt: Registrado no repositório General da linguagem Julia. Instale com Pkg.add("MultiObjectiveProblems").
       - name: MultiObjectiveLineSearches.jl
         url: https://github.com/VectorOptimizationGroup/MultiObjectiveLineSearches.jl
         summary: Reusable multiobjective line searches, extracted from MOSolvers.jl, including Armijo-type backtracking with safeguarded quadratic interpolation.
+        summary_pt: Buscas lineares multiobjetivo reutilizáveis, extraídas do MOSolvers.jl, incluindo backtracking do tipo Armijo com interpolação quadrática salvaguardada.
         docs_url: https://vectoroptimizationgroup.github.io/MultiObjectiveLineSearches.jl/dev/
         status: Public and documented; not yet registered in General. Install from the GitHub URL.
-      - name: MOMetrics.jl
-        summary: Metrics and evaluation utilities for multiobjective optimization experiments.
-        status: Currently private while under development.
+        status_pt: Público e documentado; ainda não registrado no General. Instale a partir da URL do GitHub.
+      - name: MultiObjectiveMetrics.jl
+        url: https://github.com/VectorOptimizationGroup/MultiObjectiveMetrics.jl
+        summary: Performance indicators for multiobjective optimization (Purity, Γ-spread, Δ-spread, Covering, and exact hypervolume) built on dominance with an explicit tolerance.
+        summary_pt: Indicadores de desempenho para otimização multiobjetivo (Purity, Γ-spread, Δ-spread, Covering e hipervolume exato) baseados em dominância com tolerância explícita.
+        docs_url: https://vectoroptimizationgroup.github.io/MultiObjectiveMetrics.jl/dev/
+        status: Public and documented; not yet registered in General. Install from the GitHub URL.
+        status_pt: Público e documentado; ainda não registrado no General. Instale a partir da URL do GitHub.
 
   - title: Paper Repositories
+    title_pt: Repositórios de Artigos
     description: >
       Code and experiment repositories associated with my publications.
+    description_pt: >
+      Repositórios de código e experimentos numéricos associados às minhas publicações.
     repositories:
       - name: AAS2025-PDFreeMO
         url: https://github.com/Souza-DR/AAS2025-PDFreeMO
         summary: Code for the partially derivative-free proximal method for composite multiobjective optimization in the Holder setting.
+        summary_pt: Código do método proximal parcialmente livre de derivadas para otimização multiobjetivo composta no cenário de Hölder.
         related_title: A Partially Derivative-Free Proximal Method for Composite Multiobjective Optimization in the Holder Setting
         related_url: /publications/#amaral2026pdfreemo
       - name: bls2024-conductivity
         url: https://github.com/Souza-DR/bls2024-conductivity
         summary: Code for reconstruction of Voronoi diagrams in inverse conductivity problems.
+        summary_pt: Código para reconstrução de diagramas de Voronoi em problemas inversos de condutividade.
         related_title: "Reconstruction of Voronoi diagrams: the case of inverse conductivity problems"
         related_url: /publications/#birgin2025voronoiconductivity
       - name: bls2024-potential
         url: https://github.com/Souza-DR/bls2024-potential
         summary: Code for reconstruction of Voronoi diagrams in inverse potential problems.
+        summary_pt: Código para reconstrução de diagramas de Voronoi em problemas inversos de potencial.
         related_title: Reconstruction of Voronoi diagrams in inverse potential problems
         related_url: /publications/#birgin2024voronoipotential
       - name: GlobalBFGS
         url: https://github.com/lfprudente/GlobalBFGS
         summary: Code for a globally convergent BFGS-type algorithm for nonconvex multiobjective optimization.
+        summary_pt: Código de um algoritmo do tipo BFGS globalmente convergente para otimização multiobjetivo não convexa.
         related_title: Global convergence of a BFGS-type algorithm for nonconvex multiobjective optimization problems
         related_url: /publications/#prudente2024globalbfgs
       - name: bfgsMOP
         url: https://github.com/lfprudente/bfgsMOP
         summary: Code for a quasi-Newton method with Wolfe line searches for multiobjective optimization.
+        summary_pt: Código de um método quase-Newton com buscas lineares de Wolfe para otimização multiobjetivo.
         related_title: A quasi-Newton method with Wolfe line searches for multiobjective optimization
         related_url: /publications/#prudente2022bfgswolfe

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our new preprint [A block coordinate descent method for nonconvex multiobjective optimization under Hölder continuity](https://arxiv.org/abs/2611.33441) is now available on arXiv.
+<span class="lang-en">Our new preprint <a href="https://arxiv.org/abs/2611.33441">A block coordinate descent method for nonconvex multiobjective optimization under Hölder continuity</a> is now available on arXiv.</span><span class="lang-pt">Nosso novo preprint <a href="https://arxiv.org/abs/2611.33441">A block coordinate descent method for nonconvex multiobjective optimization under Hölder continuity</a> já está disponível no arXiv.</span>
