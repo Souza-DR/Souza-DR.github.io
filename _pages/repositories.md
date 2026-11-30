@@ -14,6 +14,7 @@ nav_order: 4
 <h2>{% if group.title_pt %}<span class="lang-en">{{ group.title }}</span><span class="lang-pt">{{ group.title_pt }}</span>{% else %}{{ group.title }}{% endif %}</h2>
 
 {% if group.description %}
+
 <div class="lang-en">{{ group.description | markdownify }}</div>
 {% if group.description_pt %}
 <div class="lang-pt">{{ group.description_pt | markdownify }}</div>
@@ -23,6 +24,7 @@ nav_order: 4
 {% endif %}
 
 {% if group.people %}
+
 <p>
   <strong>{% if group.people_label_pt %}<span class="lang-en">{{ group.people_label }}:</span><span class="lang-pt">{{ group.people_label_pt }}:</span>{% else %}{{ group.people_label }}:{% endif %}</strong>
   {% for person in group.people -%}
@@ -32,6 +34,7 @@ nav_order: 4
 {% endif %}
 
 {% for repo in group.repositories %}
+
 <div class="pb-3 mb-3 border-bottom">
   <h3 class="h5 mb-1">
     {% if repo.url %}
@@ -42,10 +45,12 @@ nav_order: 4
   </h3>
 
 {% if repo.summary %}
+
 <p class="mb-1">{% if repo.summary_pt %}<span class="lang-en">{{ repo.summary }}</span><span class="lang-pt">{{ repo.summary_pt }}</span>{% else %}{{ repo.summary }}{% endif %}</p>
 {% endif %}
 
 {% if repo.related_title %}
+
 <p class="mb-1">
 <strong><span class="lang-en">Related work:</span><span class="lang-pt">Trabalho relacionado:</span></strong>
 <a href="{{ repo.related_url | relative_url }}">{{ repo.related_title }}</a>
@@ -53,10 +58,12 @@ nav_order: 4
 {% endif %}
 
 {% if repo.docs_url %}
+
 <p class="mb-1"><a href="{{ repo.docs_url }}"><span class="lang-en">Documentation</span><span class="lang-pt">Documentação</span></a></p>
 {% endif %}
 
 {% if repo.status %}
+
 <p class="mb-0"><strong>Status:</strong> {% if repo.status_pt %}<span class="lang-en">{{ repo.status }}</span><span class="lang-pt">{{ repo.status_pt }}</span>{% else %}{{ repo.status }}{% endif %}</p>
 {% endif %}
 
