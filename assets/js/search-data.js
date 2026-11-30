@@ -72,7 +72,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%64%61%6E%69%6C%6F%67%79%6E%30%31@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%73%6F%75%7A%61%64%72%31%39%39%34@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',
