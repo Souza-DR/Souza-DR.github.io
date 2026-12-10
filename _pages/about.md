@@ -11,9 +11,13 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Campinas-SP, Brazil</p>
+    <p>Professor at UFG (IIG)</p>
+    <p>Cidade Ocidental-GO, Brazil</p>
+    <p><a href="mailto:souzadanilo@ufg.br">souzadanilo@ufg.br</a></p>
   more_info_pt: >
-    <p>Campinas-SP, Brasil</p>
+    <p>Professor na UFG (IIG)</p>
+    <p>Cidade Ocidental-GO, Brasil</p>
+    <p><a href="mailto:souzadanilo@ufg.br">souzadanilo@ufg.br</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -31,13 +35,15 @@ latest_posts:
 
 <div class="lang-en" markdown="1">
 
-I am **Danilo R. Souza**, a mathematician (B.Sc., M.Sc., and Ph.D. in **Mathematics** from the **Federal University of Goias - UFG**) and a researcher working in **Continuous Optimization**, **Multiobjective Optimization**, and **Inverse Problems**.
+I am **Danilo R. Souza**, a **Professor** at the **Institute of Innovation in Management (IIG)**, **Cidade Ocidental Campus**, **Federal University of Goiás (UFG)**. I hold a B.Sc., M.Sc., and Ph.D. in **Mathematics** from **UFG**, and my research focuses on **Continuous Optimization**, **Multiobjective Optimization**, and **Inverse Problems**.
 
-I completed a **postdoctoral position in Applied Mathematics at USP (2024)**, with emphasis on **inverse problems**. My current research is strongly connected to **seismic inversion** and **Full Waveform Inversion (FWI)**, with a special interest in **large-scale stochastic optimization** for elastic FWI.
+Previously, I held **postdoctoral positions at USP (2023–2024)** in Applied Mathematics, with emphasis on **inverse problems**, and at **UNICAMP (2025–2026)**, working on **seismic inversion** and **Full Waveform Inversion (FWI)** with a special interest in **large-scale stochastic optimization** for elastic FWI.
 
-I also develop open source Julia software for multiobjective optimization through the [Vector Optimization Group]({% link _projects/vector-optimization-group.md %}), including benchmark problems, line searches, and solvers.
+I also develop open source Julia software for multiobjective optimization through the [Vector Optimization Group]({% link _projects/vector-optimization-group.md %}), including benchmark problems, line searches, metrics, and solvers.
 
-- **Location:** Campinas-SP, Brazil
+- **Affiliation:** Institute of Innovation in Management (IIG), Cidade Ocidental Campus, Federal University of Goiás (UFG)
+- **Location:** Cidade Ocidental-GO, Brazil
+- **Email:** [souzadanilo@ufg.br](mailto:souzadanilo@ufg.br)
 - **Areas:** Mathematical Optimization, Stochastic Optimization, Multiobjective Optimization, Derivative-Free Methods, Inverse Problems, FWI and EFWI
 - **Applied interests:** Computational geophysics, numerical methods, HPC, and multi-language pipelines (Julia/Python/C)
 
@@ -45,13 +51,15 @@ I also develop open source Julia software for multiobjective optimization throug
 
 <div class="lang-pt" markdown="1">
 
-Sou **Danilo R. Souza**, matemático (Bacharel, Mestre e Doutor em **Matemática** pela **Universidade Federal de Goiás - UFG**) e pesquisador nas áreas de **Otimização Contínua**, **Otimização Multiobjetivo** e **Problemas Inversos**.
+Sou **Danilo R. Souza**, **Professor** no **Instituto de Inovação em Gestão (IIG)**, **Câmpus Cidade Ocidental** da **Universidade Federal de Goiás (UFG)**. Sou matemático (Bacharel, Mestre e Doutor em **Matemática** pela **UFG**) e pesquisador nas áreas de **Otimização Contínua**, **Otimização Multiobjetivo** e **Problemas Inversos**.
 
-Realizei **pós-doutorado em Matemática Aplicada na USP (2024)**, com ênfase em **problemas inversos**. Minha pesquisa atual está fortemente conectada à **inversão sísmica** e à **Inversão da Forma de Onda Completa (FWI)**, com especial interesse em **otimização estocástica em larga escala** para FWI elástica.
+Anteriormente, realizei **pós-doutorado em Matemática Aplicada na USP (2023–2024)**, com ênfase em **problemas inversos**, e na **UNICAMP (2025–2026)**, atuando em **inversão sísmica** e **Inversão da Forma de Onda Completa (FWI)**, com especial interesse em **otimização estocástica em larga escala** para FWI elástica.
 
-Também desenvolvo softwares científicos open source em Julia para otimização multiobjetivo por meio do [Vector Optimization Group]({% link _projects/vector-optimization-group.md %}), incluindo problemas de benchmark, buscas lineares e solvers.
+Também desenvolvo softwares científicos open source em Julia para otimização multiobjetivo por meio do [Vector Optimization Group]({% link _projects/vector-optimization-group.md %}), incluindo problemas de benchmark, buscas lineares, métricas e solvers.
 
-- **Localização:** Campinas-SP, Brasil
+- **Afiliação:** Instituto de Inovação em Gestão (IIG), Câmpus Cidade Ocidental, Universidade Federal de Goiás (UFG)
+- **Localização:** Cidade Ocidental-GO, Brasil
+- **E-mail:** [souzadanilo@ufg.br](mailto:souzadanilo@ufg.br)
 - **Áreas:** Otimização Matemática, Otimização Estocástica, Otimização Multiobjetivo, Métodos Livres de Derivadas, Problemas Inversos, FWI e EFWI
 - **Interesses aplicados:** Geofísica computacional, métodos numéricos, computação de alto desempenho (HPC) e pipelines multilinguagem (Julia/Python/C)
 

@@ -1,10 +1,10 @@
 cv:
   name: Danilo R. Souza
-  headline: Pesquisador em Otimização Matemática e Problemas Inversos
+  headline: Professor da UFG (IIG) | Pesquisador em Otimização Matemática e Problemas Inversos
   email:
-    - souzadr@unicamp.br
+    - souzadanilo@ufg.br
     - souzadr1994@gmail.com
-  location: Unicamp, Campinas, SP, Brasil
+  location: UFG - IIG, Cidade Ocidental, GO, Brasil
 
   social_networks:
     - network: GitHub
@@ -16,14 +16,20 @@ cv:
 
   sections:
     Resumo Profissional:
-      - Matemático com graduação (Bacharelado), mestrado e doutorado em Matemática pela Universidade Federal de Goiás (UFG). Minha pesquisa concentra-se em otimização contínua, otimização multiobjetivo, métodos livres de derivadas, problemas inversos e otimização estocástica em larga escala para Inversão da Forma de Onda Completa (FWI). Desenvolvo softwares científicos principalmente em Julia, com interesse em métodos numéricos, geofísica computacional, computação de alto desempenho e pipelines de computação científica multilinguagem.
+      - Professor no Instituto de Inovação em Gestão (IIG), Câmpus Cidade Ocidental da Universidade Federal de Goiás (UFG), com graduação (Bacharelado), mestrado e doutorado em Matemática pela UFG. Minha pesquisa concentra-se em otimização contínua, otimização multiobjetivo, métodos livres de derivadas, problemas inversos e otimização estocástica em larga escala para Inversão da Forma de Onda Completa (FWI). Desenvolvo softwares científicos principalmente em Julia, com interesse em métodos numéricos, geofísica computacional, computação de alto desempenho e pipelines de computação científica multilinguagem.
 
     Experiência:
+      - company: Universidade Federal de Goiás - UFG, Instituto de Inovação em Gestão (IIG) - Câmpus Cidade Ocidental
+        position: Professor
+        location: Cidade Ocidental, GO, Brasil
+        start_date: "2026"
+        end_date: Atual
+
       - company: Universidade Estadual de Campinas - UNICAMP, IMECC
         position: Pesquisador de Pós-Doutorado
         location: Campinas, SP, Brasil
         start_date: "2025"
-        end_date: Atual
+        end_date: "2026"
         summary: "FUSP/RCGI/TotalEnergies - projeto nº 4157. Coordenador: Prof. Dr. Bruno S. Carmo. Supervisor: Prof. Dr. Paulo J. S. Silva."
         highlights:
           - "Projeto: AVENIR - Imagem quantitativa avançada de carbonatos do pré-sal (Caracterização de reservatórios sísmicos utilizando FWI)."

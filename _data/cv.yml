@@ -1,10 +1,10 @@
 cv:
   name: Danilo R. Souza
-  headline: Researcher in Mathematical Optimization and Inverse Problems
+  headline: Professor at UFG (IIG) | Researcher in Mathematical Optimization and Inverse Problems
   email:
-    - souzadr@unicamp.br
+    - souzadanilo@ufg.br
     - souzadr1994@gmail.com
-  location: Unicamp, Campinas, SP, Brazil
+  location: UFG - IIG, Cidade Ocidental, GO, Brazil
 
   social_networks:
     - network: GitHub
@@ -16,7 +16,7 @@ cv:
 
   sections:
     Professional Summary:
-      - Mathematician with B.Sc., M.Sc., and Ph.D. degrees in Mathematics from the Federal University of Goiás (UFG). My research focuses on continuous optimization, multiobjective optimization, derivative-free methods, inverse problems, and large-scale stochastic optimization for Full Waveform Inversion. I develop scientific software mainly in Julia, with interests in numerical methods, computational geophysics, high-performance computing, and multi-language scientific computing pipelines.
+      - Professor at the Institute of Innovation in Management (IIG), Cidade Ocidental Campus, Federal University of Goiás (UFG), with B.Sc., M.Sc., and Ph.D. degrees in Mathematics from UFG. My research focuses on continuous optimization, multiobjective optimization, derivative-free methods, inverse problems, and large-scale stochastic optimization for Full Waveform Inversion. I develop scientific software mainly in Julia, with interests in numerical methods, computational geophysics, high-performance computing, and multi-language scientific computing pipelines.
 
     Education:
       - institution: Federal University of Goiás - UFG
@@ -45,11 +45,17 @@ cv:
         end_date: "2016"
 
     Experience:
+      - company: Federal University of Goiás - UFG, Institute of Innovation in Management (IIG) - Cidade Ocidental Campus
+        position: Professor
+        location: Cidade Ocidental, GO, Brazil
+        start_date: "2026"
+        end_date: present
+
       - company: University of Campinas - UNICAMP, IMECC
         position: Postdoctoral Researcher
         location: Campinas, SP, Brazil
         start_date: "2025"
-        end_date: present
+        end_date: "2026"
         summary: "FUSP/RCGI/TotalEnergies - project no. 4157. Coordinator: Prof. Dr. Bruno S. Carmo. Supervisor: Prof. Dr. Paulo J. S. Silva."
         highlights:
           - "Project: AVENIR - Advanced quantitative imaging of pre-salt carbonates (Seismic reservoir characterization using FWI)."

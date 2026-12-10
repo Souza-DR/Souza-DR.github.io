@@ -7,11 +7,11 @@ first_name: Danilo
 middle_name: R.
 last_name: Souza
 contact_note: >
-  Mathematician and researcher in optimization and inverse problems.
+  Professor at the Federal University of Goiás (UFG - IIG, Cidade Ocidental Campus). Researcher in optimization and inverse problems.
 contact_note_pt: >
-  Matemático e pesquisador em otimização e problemas inversos.
+  Professor da Universidade Federal de Goiás (UFG - IIG, Câmpus Cidade Ocidental). Pesquisador em otimização e problemas inversos.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Researcher in mathematical optimization and inverse problems, with applications in geophysics and FWI.
+  Professor at the Federal University of Goiás (UFG - IIG, Cidade Ocidental Campus) and researcher in mathematical optimization and inverse problems, with applications in geophysics and FWI.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
